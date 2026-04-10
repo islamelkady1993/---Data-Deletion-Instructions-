@@ -1,2 +1,10 @@
-# ---Data-Deletion-Instructions-
+# ---Data-Deletion-Instructions
+
 تعليمات حذف البيانات - Data Deletion Instructions 
+تعليمات حذف البيانات - Data Deletion Instructions 
+
+ 
+
+تطبيق  reply comment لا يقوم بتخزين أي بيانات شخصية للمستخدمين. يتم استخدام التعليقات العامة بشكل لحظي لتوليد رد آلي فقط. لحذف تعليقاتك من منصة انستغرام، يرجى القيام بذلك مباشرة من خلال تطبيق انستغرام. لأي استفسارات، تواصل مع مدير التطبيق islamabdoelkady2026 
+
+ 
